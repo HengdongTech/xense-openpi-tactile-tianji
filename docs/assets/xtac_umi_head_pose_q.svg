@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1939 862" width="1939" height="862" font-family="system-ui,sans-serif" font-size="40" fill="#d1d5d9">
+<title>离线计算 Q 时仅使用首帧 Head Yaw</title>
+<rect width="1939" height="862" fill="#202529"/>
+<text x="31" y="67" font-size="37">最重要的是理解 <tspan font-weight="bold">Head Pose</tspan> 在这里的作用：</text>
+<text x="31" y="174"><tspan font-weight="bold">Head Pose</tspan> 信息</text><text x="1068" y="174">是否用于计算 <tspan font-weight="bold">Q</tspan></text>
+<g transform="translate(0 198)">
+<path d="M31 0H1907" stroke="#353a3e" stroke-width="2"/><text x="31" y="69">Head Position</text>
+<path d="M1075 38l35 35m0-35-35 35" stroke="#fa493b" stroke-width="9" stroke-linecap="round"/></g>
+<g transform="translate(0 307.6)">
+<path d="M31 0H1907" stroke="#292e32" stroke-width="2"/><text x="31" y="69">Head Yaw</text>
+<rect x="1070" y="33" width="45" height="45" rx="4" fill="#81b73f"/><path d="M1079 52l6 16 21-26" stroke="white" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+<g transform="translate(0 417.2)">
+<path d="M31 0H1907" stroke="#292e32" stroke-width="2"/><text x="31" y="69">Head Pitch</text>
+<path d="M1075 38l35 35m0-35-35 35" stroke="#fa493b" stroke-width="9" stroke-linecap="round"/></g>
+<g transform="translate(0 526.8)">
+<path d="M31 0H1907" stroke="#292e32" stroke-width="2"/><text x="31" y="69">Head Roll</text>
+<path d="M1075 38l35 35m0-35-35 35" stroke="#fa493b" stroke-width="9" stroke-linecap="round"/></g>
+<g transform="translate(0 636.4)">
+<path d="M31 0H1907" stroke="#292e32" stroke-width="2"/><text x="31" y="69">首帧之后的头部运动</text>
+<path d="M1075 38l35 35m0-35-35 35" stroke="#fa493b" stroke-width="9" stroke-linecap="round"/></g>
+<g transform="translate(0 746)">
+<path d="M31 0H1907" stroke="#292e32" stroke-width="2"/><text x="31" y="69">Flexiv 初始航向</text>
+<path d="M1075 38l35 35m0-35-35 35" stroke="#fa493b" stroke-width="9" stroke-linecap="round"/></g>
+</svg>
